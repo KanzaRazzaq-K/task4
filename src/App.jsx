@@ -16,7 +16,6 @@ function App() {
         <Features />
         <Testimonials />
         <Stats />
-        
       </main>
       <Footer />
     </div>
